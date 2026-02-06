@@ -41,13 +41,19 @@ const total = document.querySelector('#total');
 const prices = {
     shampoo: 60,
     clippers:30, 
-    detangler:60
+    detangler:100
 
 }
 
 buyBtn.addEventListener('click' , ()=>{
     calculate();
 
+})
+
+purchaseArea.addEventListener('keydown' , (e)=>{
+    if(e.key == "Enter"){
+        calculate();
+    }
 })
 
 function calculate(){
