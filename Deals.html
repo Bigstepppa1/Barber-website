@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="barberbg1.jpg" type="image/jpg">
+    <link rel="stylesheet" href="DealsStylesheet.css">
+    <title>Hot deals</title>
+</head>
+<body>
+    
+    <h1 class="header">We have alot of variety to choose from</h1>
+
+    <div class="images">
+        <div>
+            <img src="shampoo.jpg" alt="">
+            <p>shampoo for:$60</p>
+        </div>
+
+        <div>
+            <img src="clippers.jpg" alt="">
+            <p>clippers for:$30</p>
+        </div>
+
+        <div>
+            <img src="detanglers.jpg" alt="">
+            <p>detangler for:&100</p>
+        </div>
+
+        <button id="backBtn">⬅️</button>
+
+        <button id="nextBtn">➡️</button>
+    </div>
+
+    <section>
+        <input type="text"  id="purchaseArea" placeholder="enter item to purchase">
+        <input type="number"  id="counter" value="1" max="10" min="1">
+        <button id="buyBtn">click to purchase</button>
+        <p>Total: <span id="total"></span></p>
+    </secion>
+    
+    <script src="DealsJs.js"></script>
+</body>
+</html>
