@@ -164,7 +164,7 @@ li:hover{
 
 }
 .fa-solid.fa-moon:active{
-    transform: rotate(360deg);
+    transform:rotate(360deg);
 }
 
 
